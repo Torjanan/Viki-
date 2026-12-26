@@ -1,3 +1,5 @@
+> **Status (2026-12-26):** Purana demo / adhoora (VIKI AI WORLD) — ab is par kaam nahi ho raha. Active kaam TJ CHATT (`Torjanan/TJWOrLd-`) mein hai.
+
 # VIKI AI WORLD 🌐✨
 
 > **Future World Operating System**  
